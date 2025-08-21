@@ -1,0 +1,6 @@
+@UsedVehicles.Api_HostAddress = http://localhost:5187
+
+GET {{UsedVehicles.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
