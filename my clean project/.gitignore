@@ -1,0 +1,29 @@
+# .gitignore for .NET Core and Visual Studio
+# See https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
+
+### .NET Core ###
+**/bin/
+**/obj/
+**/.vs/
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
